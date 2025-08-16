@@ -1,1 +1,1 @@
-Hi, I'm Bhanu Pratap. I'm very nervous as I'm learning to use git, which is quite complicated to me. However, still I'll surely master it.
+Hi, I'm Bhanu Pratap. I'm very nervous as I'm learning to use git, which is quite complicated to me. However, still I'll surely master it. I'm adding this line to check the git log if it would able to tell me what exactly change. Let's see!
